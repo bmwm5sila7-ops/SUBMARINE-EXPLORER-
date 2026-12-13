@@ -1,0 +1,6 @@
+{
+  "name": "Submarine Explorer",
+  "description": "3D brauzer o'yini: suvosti kemasini boshqarib, okean tubini, marjon riflarini va sirli dengiz jonzotlarini o'rganing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
